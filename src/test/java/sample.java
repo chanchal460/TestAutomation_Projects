@@ -2,7 +2,7 @@ public class sample { //Syntax for a class
 
     public static void main(String[] args){
 
-        System.out.println("Hello World!!");
+        System.out.println("Hello World!!!");
 
     }
 
